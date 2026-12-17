@@ -25,4 +25,4 @@ https://product-recommendation-system-mc20.onrender.com
 • AI Chatbot for User Assistance  
 • Displays the Most Affordable Website for the Selected Product  
 • Creative and User-Friendly UI Design Across All Pages
-**polyglot persistence approach, where an application uses different databases for different requirements.
+** polyglot persistence approach, where an application uses different databases for different requirements.
